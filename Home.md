@@ -12,7 +12,7 @@ Welcome to the ScanSaga wiki!
 
 ## Milestones
 ### Part 1:
-[Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/doc/team.txt)
+* [Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/doc/team.txt)
 ### Part 2:
 * [Product Backlog](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Product-Backlog)
 ### Part 3:
