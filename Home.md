@@ -5,7 +5,7 @@ Welcome to the ScanSaga wiki!
 ## Team Members:
 * Rosy Budhathoki
 * Manahil Arif
-* Parinay Kapoor# 
+* Parinay Kapoor
 * Farhan Rashid
 * Fahim Iqbal
 * Kaylem Nice
