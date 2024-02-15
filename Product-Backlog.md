@@ -1,0 +1,36 @@
+Organizer:
+
+[US 01.01.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/7)
+US 01.01.02
+US 01.02.01
+US 01.03.01
+US 01.04.01
+US 01.05.01
+US 01.06.01
+US 01.07.01
+US 01.08.01
+US 01.09.01
+
+Attendee:
+
+US 02.01.01
+US 02.02.01
+US 02.02.02
+US 02.02.03
+US 02.03.01
+US 02.04.01
+US 02.05.01
+US 02.06.01
+
+Both:
+
+US 03.02.01
+
+Administrator:
+
+US 04.01.01
+US 04.02.01
+US 04.03.01
+US 04.04.01
+US 04.05.01
+US 04.06.01
