@@ -24,7 +24,7 @@
 
 ## Both:
 
-[US 03.02.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/24)
+* [US 03.02.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/24)
 
 ## Administrator:
 
