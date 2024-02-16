@@ -22,3 +22,4 @@ Welcome to the ScanSaga wiki!
 * Sprint1 Planning
   * [Sprint1 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint-Planning)
   * [Sprint1 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Standup)
+  * [Sprint1 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Review)
