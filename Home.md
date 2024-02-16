@@ -1,6 +1,6 @@
-Welcome to the ScanSaga wiki!
-
 # ScanSaga Wiki
+
+Welcome to the ScanSaga wiki!
 
 ## Team Members:
 * Rosy Budhathoki
@@ -10,7 +10,6 @@ Welcome to the ScanSaga wiki!
 * Fahim Iqbal
 * Kaylem Nice
 
-## Milestones
 ### Part 1:
 * [Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/doc/team.txt)
 ### Part 2:
