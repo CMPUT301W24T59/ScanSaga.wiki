@@ -27,4 +27,4 @@ Welcome to the ScanSaga wiki!
 * Sprint2 Planning(February 12, 2023 - February 19, 2023)
   * [Sprint2 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Planning)
   * [Sprint2 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Standup)
-  * [Sprint2 Review]()
+  * [Sprint2 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Review)
