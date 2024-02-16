@@ -1,6 +1,6 @@
 ## Backlog:
 * [All Issues](https://github.com/CMPUT301W24T59/ScanSaga/issues)
-* [Backlog](https://github.com/orgs/CMPUT301W24T59/projects/3/views/5)
+* [Backlog](https://github.com/orgs/CMPUT301W24T59/projects/3/views/3)
 * [User Stories](https://github.com/orgs/CMPUT301W24T59/projects/3/views/1?filterQuery=-assigned-labels%3Adesign&groupedBy%5BcolumnId%5D=78024680&visibleFields=%5B%22Title%22%2C%22Status%22%2C77931625%2C77931813%2C%22Labels%22%5D)
 
 ## Half Way Checkpoint
