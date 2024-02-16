@@ -18,3 +18,5 @@ Welcome to the ScanSaga wiki!
 * [CRC cards](https://github.com/CMPUT301W24T59/ScanSaga/blob/FarhanRashid/CRC_cards.png)
 ### Part 3:
 ### Part 4:
+
+# Sprints
