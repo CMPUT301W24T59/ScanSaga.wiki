@@ -5,17 +5,6 @@
 
 ## Half Way Checkpoint
 Stories released for Half Way Checkpoint:
-* [US 01.01.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/7)
-* [US 01.02.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/8)
-* [US 01.04.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/10)
-* [US 01.07.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/13)
-* [US 01.09.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/15)
-* [US 02.01.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/16)
-* [US 02.02.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/17)
-* [US 02.02.02](https://github.com/CMPUT301W24T59/ScanSaga/issues/18)
-* [US 02.02.03](https://github.com/CMPUT301W24T59/ScanSaga/issues/19)
-* [US 02.06.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/23)
-* [US 04.02.01](https://github.com/CMPUT301W24T59/ScanSaga/issues/26)
 
 ## Organizer:
 
