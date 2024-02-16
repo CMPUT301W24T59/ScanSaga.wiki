@@ -19,12 +19,12 @@ Welcome to the ScanSaga wiki!
 ### Part 4:
 
 # Sprints
-* Sprint1 Planning
+* Sprint1 Planning(February 4, 2023 - February 11, 2023)
   * [Sprint1 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint-Planning)
   * [Sprint1 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Standup)
   * [Sprint1 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Review)
 
-* Sprint2 Planning
+* Sprint2 Planning(February 12, 2023 - February 19, 2023)
   * [Sprint2 Planning]()
   * [Sprint2 Standup]()
   * [Sprint2 Review]()
