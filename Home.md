@@ -20,3 +20,4 @@ Welcome to the ScanSaga wiki!
 ### Part 4:
 
 # Sprints
+* [4th Feb- 11th Feb](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/MeetingMinutes.txt)
