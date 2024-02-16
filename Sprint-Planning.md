@@ -1,11 +1,11 @@
 * DATE: February 7, 2023
 ### Attendees:
-- [ ] - Rosy Budhathoki - rosybudhathoki
-- [ ] - Parinay Kapoor - PARINAYKAPOOR
-- [ ] - Fahim Iqbal - iqbalfahim094
-- [ ] - Farhan Rashid - frashid2
-- [ ] - Manahil Arif - manahil3
-- [ ] - Kaylem Nice - kaylemnicee
+- [x] - Rosy Budhathoki - rosybudhathoki
+- [x] - Parinay Kapoor - PARINAYKAPOOR
+- [x] - Fahim Iqbal - iqbalfahim094
+- [x] - Farhan Rashid - frashid2
+- [x] - Manahil Arif - manahil3
+- [x] - Kaylem Nice - kaylemnicee
 
 
 ### Time Frame
