@@ -30,3 +30,8 @@ Welcome to the ScanSaga wiki!
   * [Sprint2 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Planning)
   * [Sprint2 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Standup)
   * [Sprint2 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Review)
+
+* Sprint1 Planning(February 20, 2023 - February 27, 2023)
+  * [Sprint3 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Planning)
+  * [Sprint3 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Standup)
+  * [Sprint3 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Review)
