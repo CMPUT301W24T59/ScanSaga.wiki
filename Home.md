@@ -21,17 +21,27 @@ Welcome to the ScanSaga wiki!
 ### Part 4:
 
 # Sprints
-* Sprint1 Planning(February 4, 2023 - February 11, 2023)
+* Sprint1 Planning(February 4, 2024 - February 11, 2024)
   * [Sprint1 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint-Planning)
   * [Sprint1 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Standup)
   * [Sprint1 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint1-Review)
 
-* Sprint2 Planning(February 12, 2023 - February 19, 2023)
+* Sprint2 Planning(February 12, 2024 - February 19, 2024)
   * [Sprint2 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Planning)
   * [Sprint2 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Standup)
   * [Sprint2 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint2-Review)
 
-* Sprint1 Planning(February 20, 2023 - February 27, 2023)
+* Sprint3 Planning(February 20, 2024 - February 27, 2024)
   * [Sprint3 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Planning)
   * [Sprint3 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Standup)
   * [Sprint3 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint3-Review)
+
+* Sprint4 Planning(February 28, 2024 - March 4, 2024)
+  * [Sprint4 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint4-Planning)
+  * [Sprint4 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint4-Standup)
+  * [Sprint4 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint4-Review)
+
+* Sprint5 Planning(March 5, 2024 - March 12, 2024)
+  * [Sprint5 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Planning)
+  * [Sprint5 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Standup)
+  * [Sprint5 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Review)
