@@ -1,4 +1,4 @@
-* DATE: February 20, 2023
+* DATE: February 20, 2024
 ### Attendees:
 - [x] - Rosy Budhathoki - rosybudhathoki
 - [x] - Parinay Kapoor - PARINAYKAPOOR
@@ -9,7 +9,7 @@
 
 
 ### Time Frame
-February 20, 2023 - February 27, 2023
+February 20, 2024 - February 27, 2024
 
 ### Discussion
 * We decided to work on project 3 and start planning how the front and back end part is gonna work
