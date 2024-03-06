@@ -17,7 +17,9 @@ Welcome to the ScanSaga wiki!
 * [CRC cards](https://github.com/CMPUT301W24T59/ScanSaga/blob/FarhanRashid/CRC_cards.png)
 * [UI Design with Storyboard Image Sequences](https://github.com/CMPUT301W24T59/ScanSaga/blob/FahimIqbal/ScanSaga%20UI%20Layout%20.png)
 * [UI Figma Link](https://github.com/CMPUT301W24T59/ScanSaga/blob/ParinayKapoor/UserInterface)
+
 ### Part 3:
+* [HalfWay User Stories] (https://github.com/orgs/CMPUT301W24T59/projects/3/views/8?filterQuery=-milestone%2Fcheckpoint%3A+%22Halfway+Checkpoint%22+-assigned-labels%3Adesign)
 ### Part 4:
 
 # Sprints
