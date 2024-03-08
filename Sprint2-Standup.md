@@ -1,4 +1,4 @@
-* DATE: February 15, 2023
+* DATE: February 15, 2024
 ### Attendees:
 - [x] - Rosy Budhathoki - rosybudhathoki
 - [x] - Parinay Kapoor - PzRINAYKAPOOR
@@ -9,7 +9,7 @@
 
 
 ### Time Frame
-February 12, 2023 - February 19, 2023
+February 12, 2024- February 19, 2024
 
 ### UPDATES
 Did a zoom call 
