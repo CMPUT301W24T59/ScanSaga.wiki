@@ -24,7 +24,7 @@ Welcome to the ScanSaga wiki!
 * [UML](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/UML.png)
 * [Storyboard](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part_3_storyboard_full_3.png)
 * [UI mockups]
-  *[Image-1](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt1.png)
+> [Image-1](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt1.png)
   *[Image-2](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt2.png)
   *[Image-3](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt3.png)
   *[Image-4](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt4.png)
