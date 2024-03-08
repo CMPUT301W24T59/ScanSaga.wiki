@@ -14,7 +14,7 @@ Welcome to the ScanSaga wiki!
 * [Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/doc/team.txt)
 ### Part 2:
 * [Product Backlog](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Product-Backlog)
-* [CRC cards](https://github.com/CMPUT301W24T59/ScanSaga/wiki/CRC_Cards)
+* [CRC cards](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/CRC_cards.png)
 * [UI Design with Storyboard Image Sequences](https://github.com/CMPUT301W24T59/ScanSaga/blob/FahimIqbal/ScanSaga%20UI%20Layout%20.png)
 * [UI Figma Link](https://github.com/CMPUT301W24T59/ScanSaga/blob/ParinayKapoor/UserInterface)
 
