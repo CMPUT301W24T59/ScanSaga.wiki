@@ -1,0 +1,1 @@
+[CRC_Cards](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/CRC_cards.png)
