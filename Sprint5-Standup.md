@@ -9,7 +9,7 @@
 
 
 ### Time Frame
-March 4, 2024 = March 11, 2024
+March 5, 2024 - March 12, 2024
 
 ### UPDATES
 During Lab Session
