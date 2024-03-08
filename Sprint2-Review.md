@@ -1,4 +1,4 @@
-* DATE: February 16, 2023
+* DATE: February 16, 2024
 ### Attendees:
 - [x] - Rosy Budhathoki - rosybudhathoki
 - [x] - Parinay Kapoor - PARINAYKAPOOR
@@ -9,7 +9,7 @@
 
 
 ### Time Frame
-February 12, 2023 - February 19, 2023
+February 12, 2024- February 19, 2024
 
 
 ### Completed Tasks and Takeaways
