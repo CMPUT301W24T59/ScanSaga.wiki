@@ -1,4 +1,4 @@
-* DATE: March 4, 2024
+* DATE: March 5, 2024
 ### Attendees:
 - [x] - Rosy Budhathoki - rosybudhathoki
 - [x] - Parinay Kapoor - PARINAYKAPOOR
@@ -9,7 +9,7 @@
 
 
 ### Time Frame
-March 4, 2024 - March 11, 2024
+March 5, 2024 - March 12, 2024
 
 ### Discussion
 * We decided our progress and assigned additional tasks
