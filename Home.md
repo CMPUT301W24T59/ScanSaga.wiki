@@ -22,7 +22,7 @@ Welcome to the ScanSaga wiki!
 ### Part 3:
 * [HalfWay User Stories](https://github.com/orgs/CMPUT301W24T59/projects/3/views/8?visibleFields=%5B%22Title%22%2C%22Status%22%2C77931625%2C77931813%2C78023197%2C%22Labels%22%2C78024680%5D&filterQuery=-milestone%2Fcheckpoint%3A+%22Halfway+Checkpoint%22+-assigned-labels%3Adesign)
 * [UML](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/UML.png)
-* [Storyboard](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part_3_storyboard_full_3.png)
+* [Storyboard](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/Part3_StoryBoard.png)
 * [UI mockups]
   * [Image-1](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt1.png)
   * [Image-2](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt2.png)
