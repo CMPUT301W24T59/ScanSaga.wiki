@@ -33,7 +33,7 @@ Welcome to the ScanSaga wiki!
 * [Final Checkpoint User Stories]()
 * [UML - Final]()
 * [Storyboard - Final]()
-* [UI mockups - Final]
+* [UI mockups - Final]()
 
 # Sprints
 * Sprint1 Planning(February 4, 2024 - February 11, 2024)
