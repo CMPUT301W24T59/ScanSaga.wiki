@@ -11,7 +11,7 @@ Welcome to the ScanSaga wiki!
 * Kaylem Nice
 
 ### Part 1:
-* [Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/doc/team.txt)
+* [Project Members](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part1.txt)
 ### Part 2:
 * [Product Backlog](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Product-Backlog)
 * [CRC cards](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/CRC_cards.png)
