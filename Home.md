@@ -60,3 +60,6 @@ Welcome to the ScanSaga wiki!
   * [Sprint5 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Planning)
   * [Sprint5 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Standup)
   * [Sprint5 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint5-Review)
+
+* Sprint6 Planning(March 13, 2024 - March 20, 2024)
+  * [Sprint6 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint-6-Planning)
