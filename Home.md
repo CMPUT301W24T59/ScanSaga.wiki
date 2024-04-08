@@ -30,6 +30,10 @@ Welcome to the ScanSaga wiki!
   * [Image-4](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/part-3%20MOCKUP_pt4.png)
 
 ### Part 4:
+* [Final Checkpoint User Stories]()
+* [UML - Final]()
+* [Storyboard - Final]()
+* [UI mockups - Final]
 
 # Sprints
 * Sprint1 Planning(February 4, 2024 - February 11, 2024)
