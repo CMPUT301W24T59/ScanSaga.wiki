@@ -66,3 +66,17 @@ Welcome to the ScanSaga wiki!
   * [Sprint6 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint6-Standup)
   * [Sprint6 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint6-Review)
 
+* Sprint7 Planning(March 21, 2024 - March 28, 2024)
+  * [Sprint7 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint-7-Planning)
+  * [Sprint7 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint7-Standup)
+  * [Sprint7 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint7-Review)
+
+* Sprint8 Planning(March 29, 2024 - April 6, 2024)
+  * [Sprint8 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint8-Planning)
+  * [Sprint8 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint8-Standup)
+  * [Sprint8 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint8-Review)
+
+* Sprint9 Planning(April 7, 2024 - April 8, 2024)
+  * [Sprint9 Planning](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint9-Planning)
+  * [Sprint9 Standup](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint9-Standup)
+  * [Sprint9 Review](https://github.com/CMPUT301W24T59/ScanSaga/wiki/Sprint9-Review)
