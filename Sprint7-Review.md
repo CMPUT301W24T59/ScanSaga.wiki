@@ -15,5 +15,5 @@ March 21, 2024 - March 28, 2024
 ### Completed Tasks and Takeaways
 * Map display, my events signed up display, UML Fix
 * Merge and all commits
-* UI design, and US finilazations
+* UI design, and US finalizations
 
