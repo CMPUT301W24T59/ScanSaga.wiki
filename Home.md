@@ -32,8 +32,8 @@ Welcome to the ScanSaga wiki!
 ### Part 4:
 * [Final Checkpoint User Stories](https://github.com/orgs/CMPUT301W24T59/projects/3/views/9?groupedBy%5BcolumnId%5D=78023197&filterQuery=-milestone%2Fcheckpoint%3A+%22Final+Checkpoint%22+-assigned-labels%3Adesign&visibleFields=%5B%22Title%22%2C%22Status%22%2C78024680%2C%22Assignees%22%2C78023197%5D&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=78023197)
 * [UML - Final](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/UML_part4.final.png)
-* [Storyboard - Final]()
-* [UI mockups - Final]()
+* [Storyboard - Final](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/StoryBoard_Final.png)
+* [UI mockups - Final](https://github.com/CMPUT301W24T59/ScanSaga/blob/main/Important%20files/MockUp_final.png)
 
 # Sprints
 * Sprint1 Planning(February 4, 2024 - February 11, 2024)
